@@ -2,7 +2,8 @@
 
 Crear una Aplicación donde se puedan registrar notas. 
 
-![image.png](/.attachments/image-e29b9d9f-0c03-442d-a3fc-403f2ae3a706.png)
+<img width="1091" alt="Items" src="https://github.com/eban6789/smdev-onboarding/assets/97492287/a189c02d-e664-426c-905f-9c8c20f5e07d">
+
 
 ### Requerimientos técnicos
 
